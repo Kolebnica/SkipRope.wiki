@@ -5,7 +5,7 @@
 
 ---
 
-- [ ] **Vzpostavitev zvezne integracije**
+- [x] **Vzpostavitev zvezne integracije**
 - vse spremembe iz GitHub veje master prevede in zapakira (build),
 - izvede teste enot (unit testing) – teste bomo dodali v nadaljevanju semestra,
 - ustvari novo sliko Docker, 
@@ -13,7 +13,7 @@
 
 ---
 
-- [ ] **Upravljanje s konfiguracijo**
+- [x] **Upravljanje s konfiguracijo**
 - Konfiguracija mikrostoritev z uporabo okoljskih spremenljivk. 
 - Definiranje okoljskih spremenljivk ob zagonu vsebnikov Docker.
 - Namestitev ponovite, tokrat z uporabo orodja Docker compose.
@@ -21,7 +21,7 @@
 
 ---
 
-- [ ] **Odkrivanje storitev**
+- [x] **Odkrivanje storitev**
 - Preučite in preizkusite 
    - odkrivanje vsebnikov z uporabo koncepta Docker network (npr. docker network ls) in imenom vsebnika ter
    - odkrivanje vsebnikov znotraj namestitve Docker compose. 
@@ -29,7 +29,7 @@
 
 ---
 
-- [ ] **Kubernetes**
+- [x] **Kubernetes**
 - Deploy with kubernetes
 
 ---
