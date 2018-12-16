@@ -45,6 +45,8 @@
 - [ ] **Zbiranje metrik**
 - Storitvam dodajte končno točko, na kateri izpostavite nekaj metrik.
 
+---
+
 - [ ] **Kubernetes in dnevniške datoteke**
 - Kubernetes ponuja osnovne mehanizme za delo z dnevniki.
 - Preglejte dokumentacijo ukaza kubectl logs.
