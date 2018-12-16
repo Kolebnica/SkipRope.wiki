@@ -1,32 +1,39 @@
 Uporabniške zgodbe, ki jih bova podprla in njihove zahteve
 
-- [ ] 1. User register
-Uporabnik se registrira v sistem. Poda vse potrebne podatke, naredi se mu tudi nov prazen profil. Prikaže se mu prazen profil
+- [ ] **1. User register**  
+Uporabnik se registrira v sistem. Poda vse potrebne podatke, naredi se mu tudi nov prazen profil. Prikaže se mu prazen profil  
 
-Odvisnosti:
-User service registrira, profile service naredi nov prazen profil
+Odvisnosti:  
+User service registrira, profile service naredi nov prazen profil  
 
-- [ ] 2. User login
-Uporabnik se prijavi in prikaže se mu njegov profil
+---
 
-Odvisnosti:
-User service naredi login in dobi podatke od profile servica.
+- [ ] **2. User login**  
+Uporabnik se prijavi in prikaže se mu njegov profil  
 
+Odvisnosti:   
+User service naredi login in dobi podatke od profile servica.  
 
-- [ ] 3. Song upload
-Uporabnik naloži pesem. Pesem lahko doda na play listo.
+---
 
-Odvisnosti:
-Upload service naloži pesm, njene podatke sporoči song service in profile service, da jo dodana na seznam/play listo.
+- [ ] **3. Song upload**  
+Uporabnik naloži pesem. Pesem lahko doda na play listo.  
 
-- [ ] 4. Song to playlist
-Uporabnik pesem doda v playlisto
+Odvisnosti:  
+Upload service naloži pesm, njene podatke sporoči song service in profile service, da jo dodana na seznam/play listo.  
 
-Odvisnosti:
-Songservice in profileservice
+---
 
-- [ ] 5. Stream
-Uporabnik predvaja pesem.
+- [ ] **4. Song to playlist**  
+Uporabnik pesem doda v playlisto  
 
-Odvisnosti:
-stream service
+Odvisnosti:  
+Songservice in profileservice  
+
+---
+
+- [ ] **5. Stream**  
+Uporabnik predvaja pesem.  
+
+Odvisnosti:  
+stream service  
