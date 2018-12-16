@@ -104,7 +104,14 @@ _Contains list of songs on the playlist._
 
 _Contains data about a song._ Artist and Album ids are not necessary. If artist is not specified, it should show user's profile name. If album is not specified, there should be a "default album" for each user that lists un-albumed songs.
 
-    id, url, artist_id, album_id, title, genre, ...
+It also containes stream id (to match stream data in stream entity)
+
+    id, stream_id, artist_id, album_id, title, genre, ...
+
+## Stream
+_Containes actual song data._
+
+    stream_id, data
 
 ## Album
 
