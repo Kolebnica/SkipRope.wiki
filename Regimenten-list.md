@@ -1,0 +1,73 @@
+- [ ] **Zasnova arhitekture**
+- shemo mikrostoritev in njihovih interakcij,
+- primere sporočil in zahtevkov, ki jih bo obdelovala aplikacija, 
+- nekaj kompleksnejših zahtevkov, pri obdelavi katerih bodo sodelovale vsaj tri mikrostoritve.   
+
+---
+
+- [ ] **Vzpostavitev zvezne integracije**
+- vse spremembe iz GitHub veje master prevede in zapakira (build),
+- izvede teste enot (unit testing) – teste bomo dodali v nadaljevanju semestra,
+- ustvari novo sliko Docker, 
+- objavi sliko na portalu Docker Hub. 
+
+---
+
+- [ ] **Upravljanje s konfiguracijo**
+- Konfiguracija mikrostoritev z uporabo okoljskih spremenljivk. 
+- Definiranje okoljskih spremenljivk ob zagonu vsebnikov Docker.
+- Namestitev ponovite, tokrat z uporabo orodja Docker compose.
+- na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika.
+
+---
+
+- [ ] **Odkrivanje storitev**
+- Preučite in preizkusite 
+   - odkrivanje vsebnikov z uporabo koncepta Docker network (npr. docker network ls) in imenom vsebnika ter
+   - odkrivanje vsebnikov znotraj namestitve Docker compose. 
+- Zasnujte odkrivanje storitev v vaši aplikaciji. 
+
+---
+
+- [ ] **Kubernetes**
+- Deploy with kubernetes
+
+---
+
+- [ ] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
+- V vaše storitve dodajte API za preverjanje vitalnosti.
+- Implementirajte vsaj dve kontroli zdravja.
+- V namestitvene datoteke Kubernetes za namestitve (deployments) dodajte Liveness Probes.
+- Simulirajte bolno storitev (npr. z dinamično konfiguracijo ali POST zahtevkom) in opazujte, ali jo Kubernetes na novo zažene.
+
+---
+
+- [ ] **Zbiranje metrik**
+- Storitvam dodajte končno točko, na kateri izpostavite nekaj metrik.
+
+- [ ] **Kubernetes in dnevniške datoteke**
+- Kubernetes ponuja osnovne mehanizme za delo z dnevniki.
+- Preglejte dokumentacijo ukaza kubectl logs.
+- Izpišite dnevniške datoteke vseh podov neke namestitve (deployment).
+
+---
+
+- [ ] **Implementacija centralnega beleženja dnevnikov**
+- Storitev naj vsakemu dnevniškemu zapisu doda tudi kontekstne podatke (ime storitve, verzija, okolje...). V Log4j2 lahko za ta namen implementirate interceptor.
+- Vaše mikrostoritve naj beležijo vse vstope in izstope v metode posameznih končnih točk REST.
+- V orodju za pregled dnevnikov pripravite tri zanimive poizvedbe po dnevnikih (npr. izpis dnevnikov določene mikrostoritve, izpis vseh vstopov v določeno metodo, ...)
+
+---
+
+- [ ] **Izolacija in toleranca napak**
+- Simulirajte napako pri enem izmed klicev med dvema mikrostoritvama (npr. mikrostoritev se registrira na napačnem naslovu ali na napačnih vratih).
+- Cilj te naloge je omejiti širjenje vpliva napak posamezne mikrostoritve na celotno aplikacijo.
+- Pripravite ustrezen nadomestni mehanizem (fallback), ki se bo prožil v primeru napake na klicani mikrostoritvi.
+- Pri implementaciji odpornosti na napake lahko uporabite časovnik (timeout).
+- Uporabite prekinjevalec toka (circuit breaker). Pripravite demo, v katerem prikažete različna stanja prekinjevalca toka (odprto, pol-odprto, zaprto).
+- Ponovno simulirajte napako na eni izmed mikrostoritev in opazujte delovanje aplikacije.
+
+---
+
+- [ ] **Uporaba zunanjih (3rd party) API-jev**
+- V vašo aplikacijo vključite kak zunanji API.(npr. https://rapidapi.com/musixmatch.com/api/musixmatch)
