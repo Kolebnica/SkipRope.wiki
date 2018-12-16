@@ -1,0 +1,6 @@
+**Ports:**
+| Service  | Port |
+| ------------- | ------------- |
+| Userservice  | 8080  |
+| Profileservice  | 8081  |
+| Songservice  | 8082  |
