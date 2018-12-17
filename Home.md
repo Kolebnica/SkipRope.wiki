@@ -7,3 +7,4 @@ Welcome to the SkipRope wiki!
 | Userservice  | 8080  |
 | Profileservice  | 8081  |
 | Songservice  | 8082  |
+| Libraryservice  | 8083  |
