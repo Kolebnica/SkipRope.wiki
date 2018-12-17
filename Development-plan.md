@@ -50,21 +50,11 @@ _Service for song uploading and management._
 
 This service takes care for all CRUD operations for songs (Uploading songs and managing song entities).
 
-**Entities:** Song
+**Entities:** Song, Stream
 
 **Endpoints:**
-- <s>POST /upload</s> replaced by POST /song.
+- POST /upload
 - !CRUD /song
-
-## StreamService
-
-_Service for streaming songs._
-
-Service for accessing song files/content and streaming it. Given the song id, this service returns the content (i.e. mp3 file).
-
-**Endpoints:**
-- GET /stream/:songid:
-
 
 ## LibraryService
 
