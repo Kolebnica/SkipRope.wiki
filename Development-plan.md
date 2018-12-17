@@ -44,14 +44,17 @@ _Service for notification generating and management._
     // TODO
 
 
-## UploadService
+## SongService
 
-_Service for uploading songs._
+_Service for song uploading and management._
 
-This service takes care for uploading songs - storing them into proper storage. Service does not operate with song entities directly, but only provides URL for accessing uploaded content.
+This service takes care for all CRUD operations for songs (Uploading songs and managing song entities).
+
+**Entities:** Song
 
 **Endpoints:**
-- POST /upload
+- <s>POST /upload</s> replaced by POST /song.
+- !CRUD /song
 
 ## StreamService
 
@@ -73,7 +76,7 @@ This service is also used to get an information about a song, album, or artist.
 
 Note that **library =/= profile**. Libraries are for creators, and profiles are for everyone.
 
-**Entities:** Song, Album, Artist
+**Entities:** Album, Artist
 
 **Endpoints:**
 - !CRUD /song
