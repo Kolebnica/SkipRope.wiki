@@ -1,4 +1,4 @@
-Uporabniške zgodbe, ki jih bova podprla in njihove zahteve
+### Uporabniške zgodbe, ki jih bova podprla in njihove zahteve
 
 - [ ] **1. User register**  
 Uporabnik se registrira v sistem. Poda vse potrebne podatke, naredi se mu tudi nov prazen profil. Prikaže se mu prazen profil  
