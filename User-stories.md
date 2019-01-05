@@ -36,4 +36,4 @@ Songservice in profileservice
 Uporabnik predvaja pesem.  
 
 Odvisnosti:  
-stream service  
+song service, library service
