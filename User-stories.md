@@ -6,6 +6,14 @@ Uporabnik se registrira v sistem. Poda vse potrebne podatke, naredi se mu tudi n
 Odvisnosti:  
 User service registrira, profile service naredi nov prazen profil  
 
+**Koraki:**
+- Ime: `Nikola`
+- Priimek: `Rikola`
+- Username: `rikola`
+- Email: `rikola@jamjam.si`
+- Password: `123`
+
+
 ---
 
 - [ ] **2. User login**  
