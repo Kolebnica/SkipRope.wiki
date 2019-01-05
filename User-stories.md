@@ -22,6 +22,9 @@ Uporabnik se prijavi in prikaže se mu njegov profil
 Odvisnosti:   
 User service naredi login in dobi podatke od profile servica.  
 
+**Koraki:**
+- Username: `rikola`
+- Password: `123`
 ---
 
 - [ ] **3. Song upload**  
