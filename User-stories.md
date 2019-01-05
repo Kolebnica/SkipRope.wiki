@@ -28,7 +28,7 @@ User service naredi login in dobi podatke od profile servica.
 ---
 
 - [ ] **3. Song upload**  
-Uporabnik naloži pesem. Pesem lahko doda na play listo.  
+Uporabnik naloži pesem.
 
 Odvisnosti:  
 Upload service naloži pesm, njene podatke sporoči song service in profile service, da jo dodana na seznam/play listo.  
