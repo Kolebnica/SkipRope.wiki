@@ -16,7 +16,7 @@
 - _Upload song:_ ob nalaganju pesmi se preverijo veljavnosti artist/album id-jev (library service) in veljavnost user id-ja (profile service) + (api service in Frontend)
 - _Get song:_ ob pridobivanju podatkov o pesmih se pesmi dodajo ime albuma in ime izvajalca, ki se pridobijo iz profile servica + (ApiService in Frontend)
 - _Register user:_  ob registraciji se uporabniku naredi nov profil (user service, profile service, api service, frontend)
-- _Get profile:_ ob pridobivanju profila ProfileService naloži tudi podatke o uporabniku (UserService) in podatke o pesmih v playlistih profila (SongService).
+- _Get profile:_ ob pridobivanju profila ProfileService naloži tudi podatke o uporabniku in podatke o pesmih v playlistih profila (profile service, user service, song service).
 ---
 
 - [x] **Vzpostavitev zvezne integracije**
