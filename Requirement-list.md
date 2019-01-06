@@ -1,4 +1,4 @@
-- [ ] **Zasnova arhitekture**
+- [x] **Zasnova arhitekture**
 - shemo mikrostoritev in njihovih interakcij,
 - primere sporočil in zahtevkov, ki jih bo obdelovala aplikacija, 
 - nekaj kompleksnejših zahtevkov, pri obdelavi katerih bodo sodelovale vsaj tri mikrostoritve.   
