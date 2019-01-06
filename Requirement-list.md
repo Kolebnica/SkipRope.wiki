@@ -3,6 +3,19 @@
 - primere sporočil in zahtevkov, ki jih bo obdelovala aplikacija, 
 - nekaj kompleksnejših zahtevkov, pri obdelavi katerih bodo sodelovale vsaj tri mikrostoritve.   
 
+**Shema:**  
+![shema_latest](https://github.com/Kolebnica/SkipRope/blob/master/images/shema_latest.png)
+
+**Primer zahtevkov in sporočil:**  
+- userservice: `POST user (login)`, `PUT user (registration)`
+- profileservice: `GET profile`
+- songservice: `POST song (metadata)`, `POST/PUT stream (mp3)`, `GET stream/song`, `GET song by album/artist/user...`
+- libraryservice: `GET/PUT artist(s)`, `GET/PUT  album(s)` 
+
+**Kompleksnejši zahtevki:**
+- Upload song: ob nalaganju pesmi se preverijo veljavnosti artist/album id-jev (library service) in veljavnost user id-ja (profile service) + (api service in Frontend)
+- Get song: ob pridobivanju podatkov o pesmih se pesmi dodajo ime albuma in ime izvajalca, ki se pridobijo iz profile servica + (ApiService in Frontend)
+- Register user:  ob registraciji se uporabniku naredi nov profil (user service, profile service, api service, frontend)
 ---
 
 - [x] **Vzpostavitev zvezne integracije**
