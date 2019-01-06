@@ -24,27 +24,40 @@
 - ustvari novo sliko Docker, 
 - objavi sliko na portalu Docker Hub. 
 
+**Seznam storitev, povezav na Travis in Dockerhub:**
+- **userservice**: [Travis](https://travis-ci.org/Kolebnica/UserService), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/userservice)
+- **profileservice**: [Travis](https://travis-ci.org/Kolebnica/ProfileService), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/profileservice)
+- **libraryservice**: [Travis](https://travis-ci.org/Kolebnica/LibraryService), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/libraryservice)
+- **songservice**: [Travis](https://travis-ci.org/Kolebnica/SongService), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/songservice)
+- **apiservice**: [Travis](https://travis-ci.org/Kolebnica/ApiService), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/apiservice)
+- **frontend**: [Travis](https://travis-ci.org/Kolebnica/Frontend), [Dockerhub](https://cloud.docker.com/u/skiprope/repository/docker/skiprope/frontend)
 ---
 
 - [x] **Upravljanje s konfiguracijo**
-- Konfiguracija mikrostoritev z uporabo okoljskih spremenljivk. 
-- Definiranje okoljskih spremenljivk ob zagonu vsebnikov Docker.
-- Namestitev ponovite, tokrat z uporabo orodja Docker compose.
-- na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika.
-
+- Konfiguracija mikrostoritev z uporabo okoljskih spremenljivk. [Config file](https://github.com/Kolebnica/UserService/blob/master/config.yaml)
+- Definiranje okoljskih spremenljivk ob zagonu vsebnikov Docker. [Docker deployment](https://github.com/Kolebnica/UserService/blob/master/userservice-deployment.yaml)
+- Namestitev ponovite, tokrat z uporabo orodja Docker compose. [Docker compose](https://github.com/Kolebnica/SkipRope/blob/master/docker-compose.yaml)
+- na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika. `Consul. DODAJ PRIMER ZA LIVE CONFIG`
 ---
 
 - [x] **Odkrivanje storitev**
 - Preučite in preizkusite 
    - odkrivanje vsebnikov z uporabo koncepta Docker network (npr. docker network ls) in imenom vsebnika ter
-   - odkrivanje vsebnikov znotraj namestitve Docker compose. 
-- Zasnujte odkrivanje storitev v vaši aplikaciji. 
+   - odkrivanje vsebnikov znotraj namestitve Docker compose. [Docker compose](https://github.com/Kolebnica/SkipRope/blob/master/docker-compose.yaml)
+- Zasnujte odkrivanje storitev v vaši aplikaciji. `Consul`
 
 ---
 
 - [x] **Kubernetes**
 - Deploy with kubernetes
 
+**Povezave:**
+- userservice: \<todo\>
+- profileservice: \<todo\>
+- libraryservice: \<todo\>
+- songservice: \<todo\>
+- apiservice: \<todo\>
+- frontend: \<todo\>
 ---
 
 - [ ] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
