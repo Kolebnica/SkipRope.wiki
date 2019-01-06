@@ -13,9 +13,9 @@
 - libraryservice: `GET/PUT artist(s)`, `GET/PUT  album(s)` 
 
 **Kompleksnejši zahtevki:**
-- Upload song: ob nalaganju pesmi se preverijo veljavnosti artist/album id-jev (library service) in veljavnost user id-ja (profile service) + (api service in Frontend)
-- Get song: ob pridobivanju podatkov o pesmih se pesmi dodajo ime albuma in ime izvajalca, ki se pridobijo iz profile servica + (ApiService in Frontend)
-- Register user:  ob registraciji se uporabniku naredi nov profil (user service, profile service, api service, frontend)
+- _Upload song:_ ob nalaganju pesmi se preverijo veljavnosti artist/album id-jev (library service) in veljavnost user id-ja (profile service) + (api service in Frontend)
+- _Get song:_ ob pridobivanju podatkov o pesmih se pesmi dodajo ime albuma in ime izvajalca, ki se pridobijo iz profile servica + (ApiService in Frontend)
+- _Register user:_  ob registraciji se uporabniku naredi nov profil (user service, profile service, api service, frontend)
 ---
 
 - [x] **Vzpostavitev zvezne integracije**
