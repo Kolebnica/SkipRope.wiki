@@ -69,8 +69,10 @@
 
 ---
 
-- [ ] **Zbiranje metrik**
+- [x] **Zbiranje metrik**
 - Storitvam dodajte končno točko, na kateri izpostavite nekaj metrik.
+
+Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikrostoritvah pa so anotirane z `@Counted(name = "NameBeanCall", monotonic = true)`.
 
 ---
 
