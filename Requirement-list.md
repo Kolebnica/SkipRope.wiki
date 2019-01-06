@@ -79,7 +79,7 @@ Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikr
 - [ ] **Kubernetes in dnevniške datoteke**
 - Kubernetes ponuja osnovne mehanizme za delo z dnevniki.
 - Preglejte dokumentacijo ukaza kubectl logs.
-- Izpišite dnevniške datoteke vseh podov neke namestitve (deployment).
+- Izpišite dnevniške datoteke vseh podov neke namestitve (deployment). `kubectl logs deployment/ime-deploymenta`
 
 ---
 
