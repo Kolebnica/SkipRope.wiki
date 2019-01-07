@@ -56,7 +56,7 @@ Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/sk
 - Deploy with kubernetes
 
 **Povezave:**
-- userservice: [http://159.122.175.19:31767/health](http://159.122.175.19:31767/health)
+- userservice: [http://159.122.175.19:30000/health](http://159.122.175.19:31767/health)
 - profileservice: [http://159.122.175.19:30001/health](http://159.122.175.19:30001/health)
 - songservice: [http://159.122.175.19:30002/health](http://159.122.175.19:30002/health)
 - libraryservice: [http://159.122.175.19:30003/health](http://159.122.175.19:30003/health)
