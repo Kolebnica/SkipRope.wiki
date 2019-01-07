@@ -53,14 +53,14 @@
 - Deploy with kubernetes
 
 **Povezave:**
-- userservice: [159.122.175.19:31767/health](159.122.175.19:31767/health)
-- profileservice: [159.122.175.19:30001/health](159.122.175.19:30001/health)
-- songservice: [159.122.175.19:30002/health](159.122.175.19:30002/health)
-- libraryservice: [159.122.175.19:30003/health](159.122.175.19:30003/health)
-- apiservice: [159.122.175.19:30004/health](159.122.175.19:30004/health)
-- frontend: [159.122.175.19:30439](159.122.175.19:30439)
+- userservice: [http://159.122.175.19:31767/health](http://159.122.175.19:31767/health)
+- profileservice: [http://159.122.175.19:30001/health](http://159.122.175.19:30001/health)
+- songservice: [http://159.122.175.19:30002/health](http://159.122.175.19:30002/health)
+- libraryservice: [http://159.122.175.19:30003/health](http://159.122.175.19:30003/health)
+- apiservice: [http://159.122.175.19:30004/health](http://159.122.175.19:30004/health)
+- frontend: [http://159.122.175.19:30439](http://159.122.175.19:30439)
 
-- consul: [159.122.175.19:32524](159.122.175.19:32524)
+- consul: [http://159.122.175.19:32524](http://159.122.175.19:32524)
 ---
 
 - [ ] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
