@@ -53,12 +53,14 @@
 - Deploy with kubernetes
 
 **Povezave:**
-- userservice: \<todo\>
-- profileservice: \<todo\>
-- libraryservice: \<todo\>
-- songservice: \<todo\>
-- apiservice: \<todo\>
-- frontend: \<todo\>
+- userservice: 159.122.175.19:31767
+- profileservice: 159.122.175.19:30001
+- songservice: 159.122.175.19:30002
+- libraryservice: 159.122.175.19:30003
+- apiservice: 159.122.175.19:30004
+- frontend: 159.122.175.19:30439
+
+- consul: 159.122.175.19:32524
 ---
 
 - [ ] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
