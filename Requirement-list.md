@@ -38,7 +38,10 @@
 - Konfiguracija mikrostoritev z uporabo okoljskih spremenljivk. [Config file](https://github.com/Kolebnica/UserService/blob/master/config.yaml)
 - Definiranje okoljskih spremenljivk ob zagonu vsebnikov Docker. [Docker deployment](https://github.com/Kolebnica/UserService/blob/master/userservice-deployment.yaml)
 - Namestitev ponovite, tokrat z uporabo orodja Docker compose. [Docker compose](https://github.com/Kolebnica/SkipRope/blob/master/docker-compose.yaml)
-- na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika. `Consul. DODAJ PRIMER ZA LIVE CONFIG`
+- na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika. 
+
+Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/skiprope-configs/show-email` na `True` ali `False`. Poizvedba na specifičen profil (npr. `/api/profiles/2`) v gnezdeni entiteti User glede na nastavitev vrne email polje ali ne.
+
 ---
 
 - [x] **Odkrivanje storitev**
