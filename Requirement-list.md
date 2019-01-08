@@ -41,6 +41,7 @@
 - na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika. 
 
 Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/skiprope-configs/show-email` na `True` ali `False`. Poizvedba na specifičen profil (npr. `/api/profiles/2`) v gnezdeni entiteti User glede na nastavitev vrne email polje ali ne.
+Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/skiprope-configs/health/unhealthy` na `True` ali `False`. Poizvedba na `/health` vrne FakeHealth `UP` oz. `DOWN`.
 
 ---
 
