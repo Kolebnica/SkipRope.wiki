@@ -67,7 +67,7 @@ Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/sk
 - consul: [http://159.122.175.19:32524](http://159.122.175.19:32524)
 ---
 
-- [ ] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
+- [x] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
 - V vaše storitve dodajte API za preverjanje vitalnosti.
 - Implementirajte vsaj dve kontroli zdravja.
 - V namestitvene datoteke Kubernetes za namestitve (deployments) dodajte Liveness Probes.
