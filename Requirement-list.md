@@ -41,7 +41,10 @@
 - na smiselnem primeru podprite dinamično rekonfiguracijo storitve, npr. z uporabo konfiguracijskega strežnika. 
 
 Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/skiprope-configs/show-email` na `True` ali `False`. Poizvedba na specifičen profil (npr. `/api/profiles/2`) v gnezdeni entiteti User glede na nastavitev vrne email polje ali ne.
+
 Primer: nastavi ključ `environments/dev/services/profileservice/1.0.0/config/skiprope-configs/health/unhealthy` na `True` ali `False`. Poizvedba na `/health` vrne FakeHealth `UP` oz. `DOWN`.
+
+Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/skiprope-configs/tolerance-test` na vrednost med 0 in 100 (verjetnost uspešnega zahtevka za fault tolerance test).
 
 ---
 
@@ -103,6 +106,15 @@ Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikr
 - Pri implementaciji odpornosti na napake lahko uporabite časovnik (timeout).
 - Uporabite prekinjevalec toka (circuit breaker). Pripravite demo, v katerem prikažete različna stanja prekinjevalca toka (odprto, pol-odprto, zaprto).
 - Ponovno simulirajte napako na eni izmed mikrostoritev in opazujte delovanje aplikacije.
+
+V storitvi LibraryService ima metoda `getAlbum()` v AlbumBeanu pripravljen CircuitBreaker. Metoda se izvede uspešno glede na nastavitev ključa `environments/dev/services/libraryservice/1.0.0/config/skiprope-configs/tolerance-test`, ki naj ima vrednost med 0 in 100, t.j. verjetnost uspešnega zahtevka.
+
+Fault tolerance se lahko testira takole:
+1. Ključ `tolerance-test` se nastavi na neko nizko vrednost (npr. <10).
+2. CircuitBreaker je skonfiguriran tako, da po 5 neuspešnih klicih metode getAlbum() prekine tok za 20 sekund. Naredi vsaj 5 neuspešnih klicev na `api/albums/{id}`, npr. `/api/albums/1`.
+3. Ko se tok prekine, nastavi `tolerance-test` nazaj na 100.
+4. Ponovno poskusi klicati `/api/albums/1`. Kljub temu, da je `tolerance-test` nastavljen na 100, bodo zahtevki videti "neuspešni" (tok je prekinjen, deluje metoda `getAlbumFallback()` do preteka delay-a).
+5. Po preteku delay-a (nastavljen na 20 sekund) so zahtevki spet uspešni (deluje metoda `getAlbum()`).
 
 ---
 
