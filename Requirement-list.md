@@ -119,4 +119,4 @@ Fault tolerance se lahko testira takole:
 ---
 
 - [ ] **Uporaba zunanjih (3rd party) API-jev**
-- V vašo aplikacijo vključite kak zunanji API.(npr. https://rapidapi.com/musixmatch.com/api/musixmatch)
+- V vašo aplikacijo vključite kak zunanji API.(https://rapidapi.com/macgyverapi/api/music-graph)
