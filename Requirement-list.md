@@ -120,3 +120,4 @@ Fault tolerance se lahko testira takole:
 
 - [ ] **Uporaba zunanjih (3rd party) API-jev**
 - V vašo aplikacijo vključite kak zunanji API.(https://rapidapi.com/macgyverapi/api/music-graph)
+- Prikaze thumbnail in youtube link za izbrano pesem, ce obstaja (primer: klikni na `We are number one` songnail in pocakaj)
