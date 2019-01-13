@@ -54,7 +54,7 @@ Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/sk
 - Preučite in preizkusite 
    - odkrivanje vsebnikov z uporabo koncepta Docker network (npr. docker network ls) in imenom vsebnika ter
    - odkrivanje vsebnikov znotraj namestitve Docker compose. [Docker compose](https://github.com/Kolebnica/SkipRope/blob/master/docker-compose.yaml)
-- Zasnujte odkrivanje storitev v vaši aplikaciji. `Etcd`
+- Zasnujte odkrivanje storitev v vaši aplikaciji. [Etcd](http://henszey.github.io/etcd-browser/?fbclid=IwAR2QTFHutRrbvEsEIpHchlFKboUazgkpxXrsKt_HtN-iEHze6_Yah2hrSYc)
 
 ---
 
