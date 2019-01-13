@@ -1,4 +1,4 @@
-SWAGGER: [http://159.122.175.19:30003/api-specs/ui/?url=http://localhost:8083/api-specs/api/openapi.json#/artists/createArtist](http://159.122.175.19:30003/api-specs/ui/?url=http://localhost:8083/api-specs/api/openapi.json#/artists/createArtist)
+SWAGGER: [http://159.122.175.19:30003/api-specs/ui/?url=http://159.122.175.19:30003/api-specs/api/openapi.json#/artists/createArtist](http://159.122.175.19:30003/api-specs/ui/?url=http://localhost:8083/api-specs/api/openapi.json#/artists/createArtist)
 
 - [x] **Zasnova arhitekture**
 - shemo mikrostoritev in njihovih interakcij,
