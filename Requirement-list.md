@@ -67,7 +67,7 @@ Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/sk
 - apiservice: [http://159.122.175.19:30004/health](http://159.122.175.19:30004/health)
 - frontend: [http://159.122.175.19:32426](http://159.122.175.19:32426)
 
-- consul: [http://159.122.175.19:32524](http://159.122.175.19:32524)
+- etcd: [http://159.122.175.19:31994](http://159.122.175.19:31994)
 ---
 
 - [x] **API za preverjanje vitalnosti in Kubernetes Liveness Probes**
