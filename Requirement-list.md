@@ -65,7 +65,7 @@ Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/sk
 - songservice: [http://159.122.175.19:30002/health](http://159.122.175.19:30002/health)
 - libraryservice: [http://159.122.175.19:30003/health](http://159.122.175.19:30003/health)
 - apiservice: [http://159.122.175.19:30004/health](http://159.122.175.19:30004/health)
-- frontend: [http://159.122.175.19:31285](http://159.122.175.19:31285)
+- frontend: [http://159.122.175.19:32426](http://159.122.175.19:32426)
 
 - consul: [http://159.122.175.19:32524](http://159.122.175.19:32524)
 ---
