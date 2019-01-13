@@ -52,7 +52,7 @@ Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/sk
 - Preučite in preizkusite 
    - odkrivanje vsebnikov z uporabo koncepta Docker network (npr. docker network ls) in imenom vsebnika ter
    - odkrivanje vsebnikov znotraj namestitve Docker compose. [Docker compose](https://github.com/Kolebnica/SkipRope/blob/master/docker-compose.yaml)
-- Zasnujte odkrivanje storitev v vaši aplikaciji. `Consul`
+- Zasnujte odkrivanje storitev v vaši aplikaciji. `Etcd`
 
 ---
 
@@ -83,9 +83,14 @@ Primer: nastavi ključ `environments/dev/services/libraryservice/1.0.0/config/sk
 
 Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikrostoritvah pa so anotirane z `@Counted(name = "NameBeanCall", monotonic = true)`.
 
+- Userservice: `http://159.122.175.19:30000/metrics`
+- Profileservice: `http://159.122.175.19:30001/metrics`
+- Songservice: `http://159.122.175.19:30002/metrics`
+- Libraryservice: `http://159.122.175.19:30003/metrics`
+- Apiservice: `http://159.122.175.19:30004/metrics`
 ---
 
-- [ ] **Kubernetes in dnevniške datoteke**
+- [x] **Kubernetes in dnevniške datoteke**
 - Kubernetes ponuja osnovne mehanizme za delo z dnevniki.
 - Preglejte dokumentacijo ukaza kubectl logs.
 - Izpišite dnevniške datoteke vseh podov neke namestitve (deployment). `kubectl logs deployment/ime-deploymenta`
@@ -93,13 +98,13 @@ Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikr
 ---
 
 - [ ] **Implementacija centralnega beleženja dnevnikov**
-- Storitev naj vsakemu dnevniškemu zapisu doda tudi kontekstne podatke (ime storitve, verzija, okolje...). V Log4j2 lahko za ta namen implementirate interceptor.
+- Storitev naj vsakemu dnevniškemu zapisu doda tudi kontekstne podatke (ime storitve, verzija, okolje...). V Log4j2 lahko za ta namen implementirate interceptor. [LogContextInterceptor.java](https://github.com/Kolebnica/UserService/blob/master/api/src/main/java/api/interceptors/LogContextInterceptor.java)
 - Vaše mikrostoritve naj beležijo vse vstope in izstope v metode posameznih končnih točk REST.
-- V orodju za pregled dnevnikov pripravite tri zanimive poizvedbe po dnevnikih (npr. izpis dnevnikov določene mikrostoritve, izpis vseh vstopov v določeno metodo, ...)
+- V orodju za pregled dnevnikov pripravite tri zanimive poizvedbe po dnevnikih (npr. izpis dnevnikov določene mikrostoritve, izpis vseh vstopov v določeno metodo, ...) [Kibana](https://logit.io/a/33d72cd8-fb2f-42e3-8b24-1bde2c8e5ae3/s/7c25d11f-59cd-4fad-a03e-11fea2162e66/kibana/access)
 
 ---
 
-- [ ] **Izolacija in toleranca napak**
+- [x] **Izolacija in toleranca napak**
 - Simulirajte napako pri enem izmed klicev med dvema mikrostoritvama (npr. mikrostoritev se registrira na napačnem naslovu ali na napačnih vratih).
 - Cilj te naloge je omejiti širjenje vpliva napak posamezne mikrostoritve na celotno aplikacijo.
 - Pripravite ustrezen nadomestni mehanizem (fallback), ki se bo prožil v primeru napake na klicani mikrostoritvi.
@@ -118,6 +123,6 @@ Fault tolerance se lahko testira takole:
 
 ---
 
-- [ ] **Uporaba zunanjih (3rd party) API-jev**
+- [x] **Uporaba zunanjih (3rd party) API-jev**
 - V vašo aplikacijo vključite kak zunanji API.(https://rapidapi.com/macgyverapi/api/music-graph)
 - Prikaze thumbnail in youtube link za izbrano pesem, ce obstaja (primer: klikni na `We are number one` songnail in pocakaj)
