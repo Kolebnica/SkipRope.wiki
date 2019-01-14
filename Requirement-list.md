@@ -99,7 +99,7 @@ Vse mikrostoritve imajo izpostavljen endpoint `/metrics`, metode v Beanih v mikr
 
 ---
 
-- [ ] **Implementacija centralnega beleženja dnevnikov**
+- [x] **Implementacija centralnega beleženja dnevnikov**
 - Storitev naj vsakemu dnevniškemu zapisu doda tudi kontekstne podatke (ime storitve, verzija, okolje...). V Log4j2 lahko za ta namen implementirate interceptor. [LogContextInterceptor.java](https://github.com/Kolebnica/UserService/blob/master/api/src/main/java/api/interceptors/LogContextInterceptor.java)
 - Vaše mikrostoritve naj beležijo vse vstope in izstope v metode posameznih končnih točk REST.
 - V orodju za pregled dnevnikov pripravite tri zanimive poizvedbe po dnevnikih (npr. izpis dnevnikov določene mikrostoritve, izpis vseh vstopov v določeno metodo, ...) [Kibana](https://logit.io/a/33d72cd8-fb2f-42e3-8b24-1bde2c8e5ae3/s/7c25d11f-59cd-4fad-a03e-11fea2162e66/kibana/access), [Vizualizacije](https://kibana.logit.io/app/kibana#/visualize?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:now-12h,mode:quick,to:now)))
